@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-bite-400 hover:bg-bite-500 active:bg-bite-600 text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors duration-150 cursor-pointer;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-slate-200 hover:border-slate-300 text-slate-700 hover:text-slate-900 font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors duration-150 cursor-pointer;
+  }
+  .btn-white {
+    @apply inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-slate-900 font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors duration-150 cursor-pointer;
+  }
+  .section-label {
+    @apply text-xs font-bold tracking-widest uppercase text-bite-400;
+  }
+  .card {
+    @apply bg-white border border-slate-100 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow duration-200;
+  }
+  .prose-policy h2 {
+    @apply text-xl font-bold text-slate-900 mt-10 mb-3;
+  }
+  .prose-policy h3 {
+    @apply text-base font-semibold text-slate-800 mt-6 mb-2;
+  }
+  .prose-policy p {
+    @apply text-slate-600 leading-relaxed mb-4;
+  }
+  .prose-policy ul {
+    @apply list-disc list-inside space-y-1 text-slate-600 mb-4 pl-2;
+  }
+  .prose-policy a {
+    @apply text-bite-400 hover:text-bite-500 underline underline-offset-2;
+  }
+}
