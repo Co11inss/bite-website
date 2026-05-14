@@ -11,19 +11,19 @@ const CHANNELS = [
     icon: MessageCircle,
     title: 'General enquiries',
     description: 'Questions about BITE, feature requests, or partnerships.',
-    email: 'hello@eatwithbite.com',
+    email: 'nutriflex.systems@gmail.com',
   },
   {
     icon: Bug,
     title: 'Support & bugs',
     description: 'Something not working? We\'ll get it sorted.',
-    email: 'support@eatwithbite.com',
+    email: 'nutriflex.systems@gmail.com',
   },
   {
     icon: Mail,
     title: 'Privacy & data',
     description: 'Data requests, account deletion, or privacy concerns.',
-    email: 'privacy@eatwithbite.com',
+    email: 'nutriflex.systems@gmail.com',
   },
 ];
 

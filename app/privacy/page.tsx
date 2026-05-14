@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           <p>
             We are Nutriflex Systems, the developer of the BITE nutrition app. If you have any questions about
             this policy, you can contact us at{' '}
-            <a href="mailto:privacy@eatwithbite.com">privacy@eatwithbite.com</a>.
+            <a href="mailto:nutriflex.systems@gmail.com">nutriflex.systems@gmail.com</a>.
           </p>
 
           <h2>2. Data we collect</h2>
@@ -156,7 +156,7 @@ export default function PrivacyPage() {
           </ul>
           <p>
             To exercise any of these rights, email us at{' '}
-            <a href="mailto:privacy@eatwithbite.com">privacy@eatwithbite.com</a>. We will respond within 30
+            <a href="mailto:nutriflex.systems@gmail.com">nutriflex.systems@gmail.com</a>. We will respond within 30
             days.
           </p>
 
@@ -179,7 +179,7 @@ export default function PrivacyPage() {
             We take reasonable technical and organisational measures to protect your data, including encrypted
             connections (TLS), row-level security on our database, and restricted access to production systems.
             No system is 100% secure — if you discover a security issue, please disclose it responsibly to{' '}
-            <a href="mailto:security@eatwithbite.com">security@eatwithbite.com</a>.
+            <a href="mailto:nutriflex.systems@gmail.com">nutriflex.systems@gmail.com</a>.
           </p>
 
           <h2>11. Cookies</h2>
@@ -199,7 +199,7 @@ export default function PrivacyPage() {
           <h2>13. Contact</h2>
           <p>
             Questions, complaints, or requests:{' '}
-            <a href="mailto:privacy@eatwithbite.com">privacy@eatwithbite.com</a>
+            <a href="mailto:nutriflex.systems@gmail.com">nutriflex.systems@gmail.com</a>
           </p>
         </div>
       </section>

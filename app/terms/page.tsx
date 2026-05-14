@@ -37,7 +37,7 @@ export default function TermsPage() {
           <p>
             You are responsible for maintaining the confidentiality of your account credentials and for all
             activity that occurs under your account. Notify us immediately at{' '}
-            <a href="mailto:support@eatwithbite.com">support@eatwithbite.com</a> if you suspect unauthorised
+            <a href="mailto:nutriflex.systems@gmail.com">nutriflex.systems@gmail.com</a> if you suspect unauthorised
             access. We reserve the right to suspend or terminate accounts that violate these Terms.
           </p>
 
@@ -153,7 +153,7 @@ export default function TermsPage() {
           <h2>14. Contact</h2>
           <p>
             For questions about these Terms:{' '}
-            <a href="mailto:support@eatwithbite.com">support@eatwithbite.com</a>
+            <a href="mailto:nutriflex.systems@gmail.com">nutriflex.systems@gmail.com</a>
           </p>
         </div>
       </section>
